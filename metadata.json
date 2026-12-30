@@ -1,0 +1,6 @@
+{
+  "name": "Veritext — AI Content Detector",
+  "description": "Forensic AI content detector that analyzes documents for human versus AI authorship with confidence scores, paragraph-level highlighting, stylometric analysis, and exportable PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
